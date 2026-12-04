@@ -1,0 +1,2 @@
+# app-ads.txt for Squall Games (https://squallgames.github.io/app-ads.txt)
+# Paste the lines from the LevelPlay dashboard here (Monetize > app-ads.txt) once the app is set up there.
