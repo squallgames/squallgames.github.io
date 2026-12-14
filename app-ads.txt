@@ -1,9 +1,12 @@
 # app-ads.txt for Squall Games (https://squallgames.github.io/app-ads.txt)
-# Peel & Swap ads are mediated by Unity LevelPlay (ironSource Ads + Unity Ads).
+# Peel & Swap ads are mediated by Unity LevelPlay (ironSource Ads + Unity Ads + Google AdMob).
 OWNERDOMAIN=squallgames.github.io
 
 # ironSource Ads
 ironsrc.com, 709685, DIRECT
+
+# Google AdMob
+google.com, pub-9899200271315048, DIRECT, f08c47fec0942fa0
 
 # Unity Ads
 unity.com, 6081847, DIRECT, 96cabb5fbdde37a7
